@@ -14,8 +14,8 @@
 <meta property="og:description" content="Research in reinforcement learning, deep learning and adaptive optics.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/stix.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=3">
-<script defer src="main.js?v=3"></script>
+<link rel="stylesheet" href="style.css?v=4">
+<script defer src="main.js?v=4"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -83,6 +83,24 @@
       <a href="assets/nacre/river.jpg"><img src="assets/nacre/river.jpg" alt="A river between tall grass and flowers, with cherry trees and cliffs behind" width="1276" height="638" loading="lazy"></a>
       <a href="assets/nacre/blossom.jpg"><img src="assets/nacre/blossom.jpg" alt="A path through cherry trees in bloom" width="1276" height="638" loading="lazy"></a>
       <a href="assets/nacre/mountain-lake.jpg"><img src="assets/nacre/mountain-lake.jpg" alt="A lake surrounded by trees and grey cliffs" width="1276" height="638" loading="lazy"></a>
+    </div>
+    <p class="next">
+      <strong>PPO plays Naruto.</strong> In the game Naruto: Clash of Ninja 2, an agent (Sasuke) learns to fight the computer
+      at its highest level. It reads the positions and the damage in the game's memory, and picks one of 22 actions about 15 times
+      per second. After 120,000 decisions, it deals almost as much damage as it takes.
+    </p>
+    <div class="gallery fights">
+      <a href="assets/naruto/combo.jpg"><img src="assets/naruto/combo.jpg" alt="The agent, playing Sasuke, lands a four-hit combo on Naruto" width="1280" height="960" loading="lazy"></a>
+      <a href="assets/naruto/kick.jpg"><img src="assets/naruto/kick.jpg" alt="Sasuke kicks Naruto in the air" width="1280" height="960" loading="lazy"></a>
+      <a href="assets/naruto/fire.jpg"><img src="assets/naruto/fire.jpg" alt="Sasuke knocks Naruto down with fire" width="1280" height="960" loading="lazy"></a>
+      <svg class="curve" viewBox="0 0 585 300" role="img" aria-label="Average reward per fight during training. It goes from about -5, the level of random play, to about -1 after 120,000 decisions. 0 means equal damage.">
+        <path class="axis" d="M44 248H575"/>
+        <path class="ref" d="M44 68.0H575M44 188.2H575"/>
+        <polyline points="120,187.6 124,165.1 128,178.3 132,178.6 135,192.7 139,212.0 143,213.0 147,207.9 150,223.3 154,214.4 158,210.4 162,201.6 165,198.4 169,203.4 173,219.4 177,217.5 181,215.8 185,213.6 188,205.0 192,201.6 195,210.5 199,233.5 203,226.5 207,215.8 211,213.3 214,191.5 218,187.6 222,185.8 226,181.9 230,181.6 234,182.6 237,176.7 241,185.7 245,182.2 249,182.0 253,176.8 256,174.4 260,164.3 264,165.9 268,170.1 272,151.5 276,134.5 279,144.3 283,153.0 287,144.9 291,146.9 295,151.2 299,145.4 302,131.4 306,142.1 310,136.3 314,134.7 318,125.4 321,141.5 325,151.8 329,152.1 332,138.3 336,141.5 340,148.9 344,142.0 348,132.6 351,135.9 355,131.3 359,136.5 363,145.9 367,143.2 371,144.3 374,149.5 378,134.5 382,116.9 385,116.2 389,117.4 393,109.2 397,92.7 401,85.2 404,98.6 408,108.9 412,108.2 416,110.2 420,107.3 424,116.1 427,117.7 431,110.6 435,96.3 439,76.5 443,67.6 446,59.4 450,69.2 454,82.6 458,91.8 461,69.0 465,74.4 469,83.1 473,95.7 476,78.0 480,75.3 484,81.0 488,76.6 492,73.2 496,70.4 499,74.2 503,72.9 507,75.7 511,79.8 515,84.9 518,99.8 522,100.8 526,92.6 530,101.1 534,94.2 538,109.1 541,102.9 545,100.6 549,87.0 553,102.7 557,90.0 561,95.8 562,104.8"/>
+        <text class="title" x="0" y="20">Average reward per fight</text>
+        <text x="52" y="92">equal damage</text><text x="575" y="212" text-anchor="end">random play</text>
+        <text x="35" y="74" text-anchor="end">0</text><text x="35" y="122" text-anchor="end">−2</text><text x="35" y="170" text-anchor="end">−4</text><text x="35" y="218" text-anchor="end">−6</text><text x="44" y="272" text-anchor="start">0</text><text x="214" y="272" text-anchor="middle">40k decisions</text><text x="384" y="272" text-anchor="middle">80k</text><text x="554" y="272" text-anchor="middle">120k</text>
+      </svg>
     </div>
   </section>
 
