@@ -14,8 +14,8 @@
 <meta property="og:description" content="Research in reinforcement learning, deep learning and adaptive optics.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/stix.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
-<script defer src="main.js"></script>
+<link rel="stylesheet" href="style.css?v=2">
+<script defer src="main.js?v=2"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -38,6 +38,8 @@
 </header>
 
 <main id="main">
+  <div class="top">
+  <div class="intro">
   <p>
     I do research in machine learning, mostly reinforcement learning and deep learning. My PhD, at
     <a href="https://www.lam.fr/">LAM</a> in Marseille and Bertin ALPAO, used them to control adaptive optics,
@@ -48,6 +50,7 @@
     <a href="https://github.com/JonathanDray">GitHub</a> ·
     <a href="https://www.linkedin.com/in/jonathan-d-049519221">LinkedIn</a>
   </p>
+  </div>
 
   <section id="research">
     <h2>Research</h2>
@@ -59,6 +62,17 @@
     </ul>
   </section>
 
+  <section id="background">
+    <h2>Background</h2>
+    <ul class="papers">
+      <li>PhD in machine learning for adaptive optics, LAM and Bertin ALPAO (2023&nbsp;-&nbsp;2026)</li>
+      <li>Machine learning engineer, apprenticeship, Orange (2021&nbsp;-&nbsp;2023)</li>
+      <li>MSc in Mathematics and Data Science, Aix-Marseille Université (2021&nbsp;-&nbsp;2023)</li>
+      <li>BSc in Mathematics, Aix-Marseille Université (2018&nbsp;-&nbsp;2021)</li>
+    </ul>
+  </section>
+  </div>
+
   <section id="experiments">
     <h2>Experiments</h2>
     <p>
@@ -66,18 +80,20 @@
       plays in it and looks at the result.
     </p>
     <div class="gallery">
-      <a href="assets/nacre/forest.jpg"><img src="assets/nacre/forest.jpg" alt="An orc running on a path through cherry trees in bloom" width="1600" height="900" loading="lazy"></a>
+      <a href="assets/nacre/forest.jpg"><img src="assets/nacre/forest.jpg" alt="An orc running on a path through cherry trees in bloom" width="1920" height="1080" loading="lazy"></a>
       <a href="assets/nacre/snow.jpg"><img src="assets/nacre/snow.jpg" alt="A mountain village in the snow, with log houses and fir trees" width="1280" height="720" loading="lazy"></a>
       <a href="assets/nacre/town.jpg"><img src="assets/nacre/town.jpg" alt="A town square with a fountain, market stalls and colourful houses" width="1280" height="720" loading="lazy"></a>
       <a href="assets/nacre/fields.jpg"><img src="assets/nacre/fields.jpg" alt="The orc walking through a field of yellow flowers" width="1280" height="720" loading="lazy"></a>
       <a href="assets/nacre/lake.jpg"><img src="assets/nacre/lake.jpg" alt="A meadow by a lake, with houses on stilts" width="1280" height="720" loading="lazy"></a>
-      <a href="assets/nacre/valley.jpg"><img src="assets/nacre/valley.jpg" alt="The valley from above, with a lake, forests and red plateaus" width="960" height="540" loading="lazy"></a>
+      <a href="assets/nacre/valley.jpg"><img src="assets/nacre/valley.jpg" alt="The valley from above, with a lake, forests and red plateaus" width="1280" height="720" loading="lazy"></a>
       <a href="assets/nacre/desert.jpg"><img src="assets/nacre/desert.jpg" alt="The orc running in a red desert between high cliffs" width="960" height="540" loading="lazy"></a>
     </div>
   </section>
 
   <section id="publications">
     <h2>Publications</h2>
+    <div class="columns">
+    <div>
     <h3>First author</h3>
     <ul class="papers">
       <li><a href="https://doi.org/10.1117/12.3103665">Deep-learning-based reconstruction coupled with reinforcement learning for adaptive optics in LEO optical links</a>, SPIE Adaptive Optics Systems X (2026)</li>
@@ -85,22 +101,16 @@
       <li><a href="https://doi.org/10.1117/12.3072790">Towards AI-based predictive controllers for adaptive optics for LEO and GEO communications</a>, ICSO 2024 (2025)</li>
       <li><a href="https://doi.org/10.1117/12.3019728">Comparison of predictive control laws in adaptive optics for free-space optical communications</a>, SPIE Adaptive Optics Systems IX (2024)</li>
     </ul>
+    </div>
+    <div>
     <h3>Co-author</h3>
     <ul class="papers">
       <li><a href="https://arxiv.org/abs/2606.10771">On-sky demonstration of reinforcement learning for adaptive optics control</a>, accepted by Astronomy &amp; Astrophysics (2026)</li>
       <li><a href="https://doi.org/10.1117/12.3019758">PAPYRUS: from an adaptive optics system to an instrumental platform</a>, SPIE Adaptive Optics Systems IX (2024)</li>
       <li><a href="https://doi.org/10.1364/AOPT.2024.OF1F.4">Simulation of LQG control with pyramid wavefront sensor: preparation of PAPYRUS implementation</a>, Optica Imaging Congress (2024)</li>
     </ul>
-  </section>
-
-  <section id="background">
-    <h2>Background</h2>
-    <ul class="papers">
-      <li>PhD in machine learning for adaptive optics, LAM and Bertin ALPAO (2023 - 2026)</li>
-      <li>Machine learning engineer, apprenticeship, Orange (2021 - 2023)</li>
-      <li>MSc in Mathematics and Data Science, Aix-Marseille Université (2021 - 2023)</li>
-      <li>BSc in Mathematics, Aix-Marseille Université (2018 - 2021)</li>
-    </ul>
+    </div>
+    </div>
   </section>
 
   <section id="contact">
@@ -111,8 +121,8 @@
 
 <footer>
   <nav aria-label="Sections">
-    <a href="#top">Home</a> · <a href="#research">Research</a> · <a href="#experiments">Experiments</a> ·
-    <a href="#publications">Publications</a> · <a href="#background">Background</a> · <a href="#contact">Contact</a>
+    <a href="#top">Home</a> · <a href="#research">Research</a> · <a href="#background">Background</a> ·
+    <a href="#experiments">Experiments</a> · <a href="#publications">Publications</a> · <a href="#contact">Contact</a>
   </nav>
 </footer>
 
