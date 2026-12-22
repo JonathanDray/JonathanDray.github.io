@@ -67,7 +67,7 @@ footer a { white-space: nowrap; }
   .columns { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 4vw, 80px); }
   .columns > div + div { margin-top: 0; }
   .gallery { grid-template-columns: repeat(3, 1fr); }
-  .gallery a:first-child img { aspect-ratio: 2.2; object-fit: cover; object-position: 50% 85%; }
+  .gallery a:first-child { grid-column: auto; }
 }
 
 @media (min-width: 1200px) {
